@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Panel de Reseñas al toque.">
+  <title>Panel · Reseñas al toque</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <main id="app" class="admin-app"></main>
+  <noscript>
+    <p class="text-center">Activá JavaScript para usar el panel.</p>
+  </noscript>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/lib/supabase.js"></script>
+  <script src="js/models/AuthModel.js"></script>
+  <script src="js/models/BusinessModel.js"></script>
+  <script src="js/models/MetricsModel.js"></script>
+  <script src="js/models/FeedbackModel.js"></script>
+  <script src="js/views/QrView.js"></script>
+  <script src="js/views/PanelView.js"></script>
+  <script src="js/controllers/PanelController.js"></script>
+  <script src="js/main/admin.js"></script>
+</body>
+</html>

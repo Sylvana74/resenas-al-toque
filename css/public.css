@@ -1,0 +1,156 @@
+.public-card {
+  width: 100%;
+  max-width: 480px;
+}
+
+.public-card__eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.public-card__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.public-card__intro {
+  margin: 0 0 1.25rem;
+  font-size: 1rem;
+}
+
+.public-card__note {
+  margin: 1.25rem 0 0;
+}
+
+.public-card__action {
+  margin-top: 1rem;
+}
+
+.public-card__back {
+  justify-content: flex-start;
+  margin-bottom: 0.5rem;
+  padding-left: 0.25rem;
+  width: auto;
+}
+
+.emoji-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.emoji-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 118px;
+  padding: 0.875rem 0.5rem;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  transition: transform 0.12s ease, border-color 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.emoji-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.emoji-btn:active {
+  transform: scale(0.97);
+}
+
+.emoji-btn__face {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.emoji-btn__label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.emoji-btn--bad:hover {
+  border-color: #e0796f;
+}
+
+.emoji-btn--ok:hover {
+  border-color: #e2b24a;
+}
+
+.emoji-btn--great {
+  border-color: #b7e4c0;
+  background-color: #f2fbf4;
+}
+
+.emoji-btn--great:hover {
+  border-color: #3fb950;
+}
+
+.feedback-emoji {
+  margin: 0 auto 0.5rem;
+  font-size: 3.25rem;
+  line-height: 1;
+  text-align: center;
+}
+
+.feedback-emoji--pulse {
+  animation: public-pulse 0.9s ease-in-out infinite alternate;
+}
+
+.feedback-form {
+  margin-top: 0.25rem;
+  text-align: left;
+}
+
+.feedback-form .field__label {
+  font-size: 0.9375rem;
+}
+
+@keyframes public-pulse {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.12);
+  }
+}
+
+@media (max-width: 360px) {
+  .emoji-options {
+    gap: 0.5rem;
+  }
+
+  .emoji-btn {
+    min-height: 104px;
+    padding: 0.75rem 0.35rem;
+  }
+
+  .emoji-btn__face {
+    font-size: 2.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emoji-btn,
+  .feedback-emoji--pulse {
+    animation: none;
+    transition: none;
+  }
+
+  .emoji-btn:hover,
+  .emoji-btn:active {
+    transform: none;
+  }
+}
