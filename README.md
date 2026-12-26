@@ -33,3 +33,16 @@ Micro-SaaS web para comercios locales que centraliza la gestión de reseñas en 
 │   └── main/           # Puntos de entrada (public, login, admin)
 └── supabase/
     └── schema.sql      # Tablas, políticas RLS, funciones RPC y GRANTs
+
+```
+
+Cómo levantarlo en local
+Cloná este repositorio.
+Ejecutá supabase/schema.sql en el SQL Editor de tu proyecto en Supabase.
+Colocá tu SUPABASE_URL y ANON_KEY en js/config.js.
+Serví la carpeta raíz con cualquier servidor estático local (por ejemplo, npx http-server -p 8080).
+
+Licencia
+
+Todos los derechos reservados. Proyecto de código cerrado para uso comercial.
+
