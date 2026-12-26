@@ -12,9 +12,14 @@
 
     init() {
       const params = new URLSearchParams(window.location.search);
-      const rawSlug = params.get('b') || '';
-      this.slug = this.model.normalizeSlug(rawSlug);
+      const rawSlug = params.get('b');
 
+      if (!rawSlug) {
+        window.location.replace('login.html');
+        return;
+      }
+
+      this.slug = this.model.normalizeSlug(rawSlug);
       if (!this.slug || !this.model.isValidSlug(this.slug)) {
         this.view.renderError(
           'Link inválido',
